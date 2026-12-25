@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/halilozel1903/StreamingText/actions/workflows/ci.yml"><img src="https://github.com/halilozel1903/StreamingText/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <img src="https://img.shields.io/badge/Swift-6.2-F05138?logo=swift&logoColor=white" alt="Swift 6.2">
+  <img src="https://img.shields.io/badge/Swift-6.2%2B-F05138?logo=swift&logoColor=white" alt="Swift 6.2 or newer">
   <img src="https://img.shields.io/badge/iOS-17%2B-000000?logo=apple" alt="iOS 17+">
   <img src="https://img.shields.io/badge/macOS-14%2B-000000?logo=apple" alt="macOS 14+">
   <img src="https://img.shields.io/badge/SPM-compatible-brightgreen" alt="Swift Package Manager">
@@ -22,11 +22,19 @@ StreamingTextView(reply)
 
 ## Screenshots
 
-Captured from the example chat app on an iOS 26 simulator by CI.
+Captured from the example chat app on an iOS 27 simulator by CI.
 
 | Mid-stream (healed Markdown + caret) | Finished answer | Dark mode |
 | :---: | :---: | :---: |
 | <img src="docs/screenshots/streaming-light.png" alt="Answer streaming in with a caret" width="260"> | <img src="docs/screenshots/chat-light.png" alt="Finished answer with formatted Markdown" width="260"> | <img src="docs/screenshots/streaming-dark.png" alt="Streaming in dark mode" width="260"> |
+
+<details>
+<summary>More screens in dark mode</summary>
+<br>
+
+<img src="docs/screenshots/chat-dark.png" alt="Finished answer with formatted Markdown, in dark mode" width="260">
+
+</details>
 
 ## Why
 
@@ -54,7 +62,7 @@ https://github.com/halilozel1903/StreamingText
 or in `Package.swift`:
 
 ```swift
-.package(url: "https://github.com/halilozel1903/StreamingText", from: "1.0.0")
+.package(url: "https://github.com/halilozel1903/StreamingText", from: "1.1.0")
 ```
 
 ## Usage
@@ -141,8 +149,12 @@ open StreamingTextDemo.xcodeproj
 
 ## Requirements
 
-- Xcode 26+ (Swift 6.2)
+- Xcode 26 or later (Swift 6.2 or newer); built and tested with Xcode 27 and Swift 6.4
 - iOS 17+ / macOS 14+
+
+## Contributing
+
+Issues and pull requests are welcome. Please run `swift test` before opening a PR.
 
 ## License
 
